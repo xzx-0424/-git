@@ -8,5 +8,9 @@
 git log 查看每个版本的信息
 git reset hard-- 版本号（回滚）
 
+<<<<<<< HEAD
 
 修复bug
+=======
+开发100%
+>>>>>>> dev
