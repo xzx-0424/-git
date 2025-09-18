@@ -7,3 +7,6 @@
 生成版本
 git log 查看每个版本的信息
 git reset hard-- 版本号（回滚）
+
+
+修复bug
