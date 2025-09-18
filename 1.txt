@@ -5,3 +5,5 @@
 红色：未被管理的文件 git add（文件名）git add .(全部文件)
 绿色：git已经管理起来的 git commit -m '描述信息'
 生成版本
+git log 查看每个版本的信息
+git reset hard-- 版本号（回滚）
