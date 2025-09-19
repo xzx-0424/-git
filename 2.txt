@@ -1,0 +1,27 @@
+1.进入要管理的目录
+2.git init 初始化
+3.git status 检测当前目录下文件状态
+4.三种状态变化
+红色：未被管理的文件 git add（文件名）git add .(全部文件)
+绿色：git已经管理起来的 git commit -m '描述信息'
+生成版本
+git log 查看版本记录
+git reset --hard 版本号（回滚）
+
+git reflog 
+git reset --hard 版本号（回滚之后的版本）
+
+git reset HEAD 文件名 从绿区回到红区
+git checkout -- 文件名 从红区回到初始区域
+
+git branch 查看所属分支
+git branch 分支名 （生成新分支）
+git checkout 分支名 （切换分支）
+
+
+======分支命令总结======
+git branch 查看分支
+git branch 分支名称 （创建分支）
+git checkout 分支名称 （切换分支）
+git merge 要合并的分支  注意：切换分支再合并，产生冲突需要自己手改
+git branch -d 分支名称 （删除分支）
